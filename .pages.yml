@@ -1,0 +1,162 @@
+# Pages CMS configuration – https://app.pagescms.org
+# Defines the editing forms for the website content. Saving in Pages CMS commits to GitHub,
+# and the "Build and deploy website" workflow publishes the change in about a minute.
+
+media:
+  input: assets/uploads
+  output: /assets/uploads
+
+content:
+  - name: company
+    label: Company details & home page
+    type: file
+    path: data/site.json
+    fields:
+      - name: company
+        label: Company details
+        type: object
+        fields:
+          - { name: name, label: Company name, type: string, required: true }
+          - { name: tagline, label: Tagline, type: string }
+          - { name: phone, label: Phone (for links, e.g. +919311898358), type: string, required: true }
+          - { name: phone_display, label: Phone (as shown on site), type: string, required: true }
+          - { name: whatsapp, label: WhatsApp number (digits only, with 91), type: string }
+          - { name: email, label: Email (also receives form enquiries), type: string, required: true }
+          - { name: address, label: Office address, type: string }
+          - { name: map_query, label: Google Maps search text, type: string }
+          - { name: hours, label: Working hours, type: string }
+          - { name: linkedin, label: LinkedIn page URL (optional), type: string }
+          - { name: footer_text, label: Footer description, type: text }
+      - name: seo
+        label: Google search (home page)
+        type: object
+        fields:
+          - { name: title, label: Page title, type: string }
+          - { name: description, label: Description, type: text }
+      - name: hero
+        label: Home page banner slides
+        type: object
+        fields:
+          - name: slides
+            label: Slides
+            type: object
+            list: true
+            fields:
+              - { name: eyebrow, label: Small label, type: string }
+              - { name: title, label: Heading, type: string }
+              - { name: text, label: Text, type: text }
+              - { name: button_text, label: Button text, type: string }
+              - { name: button_link, label: Button link (e.g. cloud.html), type: string }
+      - { name: highlights, label: Banner highlights, type: string, list: true }
+      - name: stats
+        label: Home page numbers
+        type: object
+        list: true
+        fields:
+          - { name: value, label: Value (e.g. 50+), type: string }
+          - { name: label, label: Label, type: string }
+      - name: home_intro
+        label: Home page intro
+        type: object
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - { name: paragraphs, label: Paragraphs, type: text, list: true }
+          - { name: points, label: Tick points, type: string, list: true }
+      - name: about
+        label: About Us page
+        type: object
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - { name: paragraphs, label: Paragraphs, type: text, list: true }
+          - { name: approach, label: Our approach points, type: string, list: true }
+          - { name: mission, label: Mission, type: text }
+          - { name: vision, label: Vision, type: text }
+          - { name: values, label: Values, type: text }
+      - name: process
+        label: How we work (steps)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Step title, type: string }
+          - { name: text, label: Step text, type: text }
+      - name: why
+        label: Why choose us
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: text }
+      - name: industries
+        label: Industries we serve
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Industry, type: string }
+          - name: icon
+            label: Icon
+            type: select
+            options:
+              values: ["audit", "backup", "bank", "bug", "build", "cable", "cctv", "chart", "clock", "cloud", "compass", "deploy", "doc", "edu", "eye", "factory", "finger", "gov", "headset", "health", "hotel", "it", "laptop", "license", "lock", "logistics", "mail", "migrate", "network", "office", "people", "phone", "pin", "power", "printer", "radar", "retail", "rocket", "router", "server", "shield", "wifi", "wrench"]
+      - name: faq
+        label: FAQ
+        type: object
+        list: true
+        fields:
+          - { name: question, label: Question, type: string }
+          - { name: answer, label: Answer, type: text }
+      - name: cta
+        label: Call-to-action banner
+        type: object
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - { name: text, label: Text, type: text }
+
+  - name: services
+    label: Services (7 service pages)
+    type: file
+    path: data/services.json
+    list: true
+    fields:
+      - { name: title, label: Service name, type: string, required: true }
+      - { name: slug, label: Page file name (no spaces, e.g. hardware), type: string, required: true }
+      - name: icon
+        label: Icon
+        type: select
+        options:
+          values: ["audit", "backup", "bank", "bug", "build", "cable", "cctv", "chart", "clock", "cloud", "compass", "deploy", "doc", "edu", "eye", "factory", "finger", "gov", "headset", "health", "hotel", "it", "laptop", "license", "lock", "logistics", "mail", "migrate", "network", "office", "people", "phone", "pin", "power", "printer", "radar", "retail", "rocket", "router", "server", "shield", "wifi", "wrench"]
+      - { name: menu_tagline, label: Menu tagline, type: string }
+      - { name: summary, label: Short summary (cards & Google), type: text }
+      - { name: intro, label: Page introduction, type: text }
+      - name: oem_categories
+        label: OEM categories shown on this page
+        type: select
+        options:
+          multiple: true
+          values: ["Hardware", "Surveillance & Biometrics", "Power", "Networking", "Software", "Cloud", "Cyber Security", "Backup"]
+      - name: offerings
+        label: Offerings
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - name: icon
+            label: Icon
+            type: select
+            options:
+              values: ["audit", "backup", "bank", "bug", "build", "cable", "cctv", "chart", "clock", "cloud", "compass", "deploy", "doc", "edu", "eye", "factory", "finger", "gov", "headset", "health", "hotel", "it", "laptop", "license", "lock", "logistics", "mail", "migrate", "network", "office", "people", "phone", "pin", "power", "printer", "radar", "retail", "rocket", "router", "server", "shield", "wifi", "wrench"]
+          - { name: text, label: Description, type: text }
+          - { name: points, label: Bullet points, type: string, list: true }
+
+  - name: oems
+    label: OEM partners / brands
+    type: file
+    path: data/oems.json
+    list: true
+    fields:
+      - { name: name, label: Brand name, type: string, required: true }
+      - name: category
+        label: Category
+        type: select
+        options:
+          values: ["Hardware", "Surveillance & Biometrics", "Power", "Networking", "Software", "Cloud", "Cyber Security", "Backup"]
+      - { name: logo, label: Logo (optional – shows brand name if empty), type: image }

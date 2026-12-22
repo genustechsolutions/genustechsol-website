@@ -1,0 +1,554 @@
+[
+  {
+    "slug": "hardware",
+    "title": "IT Hardware",
+    "icon": "laptop",
+    "menu_tagline": "Laptops, servers, biometrics, CCTV",
+    "summary": "Laptops, desktops, workstations, servers, printers, biometrics and power: genuine OEM hardware, configured and delivered.",
+    "intro": "From a single laptop to a full office rollout, we source genuine hardware from leading OEMs, configure it to your standards and deliver it ready to use, with warranty and support handled.",
+    "oem_categories": [
+      "Hardware",
+      "Surveillance & Biometrics",
+      "Power"
+    ],
+    "offerings": [
+      {
+        "icon": "laptop",
+        "title": "Laptops, Desktops & Workstations",
+        "text": "Business notebooks, desktops, all-in-ones and high-performance workstations for every role.",
+        "points": [
+          "Business & premium laptops",
+          "Desktops & all-in-ones",
+          "CAD / design workstations",
+          "Bulk imaging & deployment"
+        ]
+      },
+      {
+        "icon": "server",
+        "title": "Servers & Storage",
+        "text": "Rack and tower servers, NAS/SAN storage and virtualisation sized for your workload.",
+        "points": [
+          "Rack & tower servers",
+          "NAS / SAN storage",
+          "Virtualisation hosts",
+          "Server room & rack setup"
+        ]
+      },
+      {
+        "icon": "finger",
+        "title": "Biometrics & Access Control",
+        "text": "Attendance and access control systems integrated with HR and payroll.",
+        "points": [
+          "Biometric & face attendance",
+          "Door access control",
+          "RFID / card readers",
+          "Payroll software integration"
+        ]
+      },
+      {
+        "icon": "cctv",
+        "title": "CCTV & Surveillance",
+        "text": "IP cameras, NVRs and remote viewing for offices, warehouses and retail.",
+        "points": [
+          "IP / HD cameras & NVRs",
+          "Remote mobile viewing",
+          "Site survey & installation",
+          "CCTV AMC"
+        ]
+      },
+      {
+        "icon": "printer",
+        "title": "Printers, Scanners & Peripherals",
+        "text": "Printers, MFDs, scanners, monitors, docking stations and accessories.",
+        "points": [
+          "Laser & ink-tank printers",
+          "Multifunction devices",
+          "Monitors & docks",
+          "Keyboards, mice & accessories"
+        ]
+      },
+      {
+        "icon": "power",
+        "title": "Power Solutions",
+        "text": "Online/offline UPS, batteries and power backup for desks and server rooms.",
+        "points": [
+          "Online & line-interactive UPS",
+          "Server room power",
+          "Battery replacement",
+          "Power audits"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "software",
+    "title": "Software & Licensing",
+    "icon": "license",
+    "menu_tagline": "Microsoft 365, Google Workspace, Adobe",
+    "summary": "Genuine Microsoft 365, Google Workspace, Adobe, Autodesk and business software, with licensing and renewals managed.",
+    "intro": "Stay compliant and productive with genuine software. We advise on the right licence model, deploy it, and track renewals so nothing lapses.",
+    "oem_categories": [
+      "Software"
+    ],
+    "offerings": [
+      {
+        "icon": "mail",
+        "title": "Microsoft 365",
+        "text": "Business email, Teams, OneDrive and Office apps, set up with security best practice.",
+        "points": [
+          "Business Basic / Standard / Premium",
+          "E3 / E5 enterprise plans",
+          "Tenant setup & domain config",
+          "User onboarding & training"
+        ]
+      },
+      {
+        "icon": "cloud",
+        "title": "Google Workspace",
+        "text": "Gmail, Drive, Meet and Docs for teams that work in the Google ecosystem.",
+        "points": [
+          "Business Starter to Enterprise",
+          "Domain & email setup",
+          "Migration from other platforms",
+          "Admin & security policies"
+        ]
+      },
+      {
+        "icon": "doc",
+        "title": "Adobe & Creative Software",
+        "text": "Adobe Creative Cloud, Acrobat Pro and Sign for design and document teams.",
+        "points": [
+          "Creative Cloud for Teams",
+          "Acrobat Pro & Adobe Sign",
+          "Named-user & VIP licensing",
+          "Renewals & seat management"
+        ]
+      },
+      {
+        "icon": "build",
+        "title": "Design & Engineering",
+        "text": "CAD, BIM and engineering software for architecture, manufacturing and construction.",
+        "points": [
+          "Autodesk AutoCAD & Revit",
+          "Autodesk subscriptions",
+          "Workstation sizing for CAD",
+          "Licence administration"
+        ]
+      },
+      {
+        "icon": "license",
+        "title": "OS, Server & Business Software",
+        "text": "Windows, Windows Server, SQL and business apps for finance and operations.",
+        "points": [
+          "Windows 11 Pro & Enterprise",
+          "Windows Server & CALs",
+          "Tally Prime & Zoho",
+          "Volume licensing (CSP / MPSA)"
+        ]
+      },
+      {
+        "icon": "shield",
+        "title": "Antivirus & Endpoint Security",
+        "text": "Licensed endpoint protection for desktops, laptops and servers.",
+        "points": [
+          "Quick Heal / Seqrite",
+          "Microsoft Defender for Business",
+          "Central console management",
+          "Renewals & compliance"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cloud",
+    "title": "Cloud Solutions",
+    "icon": "cloud",
+    "menu_tagline": "AWS, Azure, Google Cloud",
+    "summary": "AWS, Microsoft Azure and Google Cloud: migration, hosting, backup and managed cloud for growing businesses.",
+    "intro": "Move workloads to the cloud with a clear plan and predictable costs. We design, migrate and manage infrastructure on AWS, Microsoft Azure and Google Cloud.",
+    "oem_categories": [
+      "Cloud"
+    ],
+    "offerings": [
+      {
+        "icon": "rocket",
+        "title": "Cloud Migration",
+        "text": "Lift-and-shift or re-architect servers, apps and data to the cloud with minimal downtime.",
+        "points": [
+          "Readiness assessment",
+          "Server & application migration",
+          "Database migration",
+          "Cut-over & go-live support"
+        ]
+      },
+      {
+        "icon": "server",
+        "title": "Cloud Infrastructure",
+        "text": "Virtual machines, storage, networking and hosting on AWS, Azure or GCP.",
+        "points": [
+          "AWS EC2 / Azure VMs / GCE",
+          "Web & application hosting",
+          "VPN & hybrid connectivity",
+          "Landing zone setup"
+        ]
+      },
+      {
+        "icon": "backup",
+        "title": "Cloud Backup & DR",
+        "text": "Automated off-site backup and disaster recovery for servers and Microsoft 365.",
+        "points": [
+          "Azure Backup / AWS Backup",
+          "Microsoft 365 backup",
+          "DR site in the cloud",
+          "Periodic restore testing"
+        ]
+      },
+      {
+        "icon": "chart",
+        "title": "Cost Optimisation",
+        "text": "Right-size resources and cut cloud waste without affecting performance.",
+        "points": [
+          "Usage & bill analysis",
+          "Reserved instances / savings plans",
+          "Rightsizing & scheduling",
+          "Monthly cost reports"
+        ]
+      },
+      {
+        "icon": "lock",
+        "title": "Cloud Security",
+        "text": "Identity, access and security controls designed into your cloud from day one.",
+        "points": [
+          "IAM & MFA policies",
+          "Security groups & firewalls",
+          "Logging & monitoring",
+          "Compliance baselines"
+        ]
+      },
+      {
+        "icon": "headset",
+        "title": "Managed Cloud",
+        "text": "Ongoing monitoring, patching and administration of your cloud environment.",
+        "points": [
+          "24×7 monitoring options",
+          "Patch & backup management",
+          "Change & incident handling",
+          "Monthly service reports"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "networking",
+    "title": "Networking",
+    "icon": "network",
+    "menu_tagline": "Cabling, switching, Wi-Fi, SD-WAN",
+    "summary": "Structured cabling, switching, routing, enterprise Wi-Fi and SD-WAN, designed for fast, stable, secure connectivity.",
+    "intro": "A reliable network is the backbone of every office. We design, install and support wired and wireless networks that scale with your business.",
+    "oem_categories": [
+      "Networking"
+    ],
+    "offerings": [
+      {
+        "icon": "cable",
+        "title": "Structured Cabling",
+        "text": "Cat6/Cat6A copper and fibre cabling with racks, patching and labelling.",
+        "points": [
+          "Cat6 / Cat6A / fibre",
+          "Racks & patch panels",
+          "Testing & certification",
+          "As-built documentation"
+        ]
+      },
+      {
+        "icon": "router",
+        "title": "Switching & Routing",
+        "text": "Managed switches, routers and core network design for offices and campuses.",
+        "points": [
+          "L2 / L3 managed switches",
+          "Routers & load balancers",
+          "VLAN design",
+          "Network redundancy"
+        ]
+      },
+      {
+        "icon": "wifi",
+        "title": "Enterprise Wi-Fi",
+        "text": "Seamless, secure wireless coverage with centralised management.",
+        "points": [
+          "Site survey & heat-mapping",
+          "Access points & controllers",
+          "Guest Wi-Fi & captive portals",
+          "Roaming & coverage tuning"
+        ]
+      },
+      {
+        "icon": "network",
+        "title": "SD-WAN & Branch Connectivity",
+        "text": "Secure, high-availability links between head office, branches and cloud.",
+        "points": [
+          "SD-WAN deployment",
+          "Site-to-site VPN",
+          "Multi-ISP failover",
+          "Bandwidth management"
+        ]
+      },
+      {
+        "icon": "eye",
+        "title": "Network Monitoring",
+        "text": "Proactive monitoring to catch issues before users notice.",
+        "points": [
+          "Uptime & performance monitoring",
+          "Alerts & reporting",
+          "Firmware management",
+          "Capacity planning"
+        ]
+      },
+      {
+        "icon": "office",
+        "title": "Data Centre & Server Room",
+        "text": "Planning and build-out of server rooms and small data centres.",
+        "points": [
+          "Rack layout & cooling",
+          "Power & UPS planning",
+          "Cable management",
+          "Environmental monitoring"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cyber-security",
+    "title": "Cyber Security",
+    "icon": "shield",
+    "menu_tagline": "VAPT, assessments, SIEM, firewalls",
+    "summary": "Penetration testing, cyber security assessments, SIEM/SOC, firewalls and endpoint protection to keep your business secure.",
+    "intro": "Threats keep changing, and your defences should too. We find your weak spots before attackers do, then put the right controls and monitoring in place.",
+    "oem_categories": [
+      "Cyber Security",
+      "Backup"
+    ],
+    "offerings": [
+      {
+        "icon": "bug",
+        "title": "Penetration Testing (VAPT)",
+        "text": "Ethical hacking of networks, web apps, mobile apps and cloud to find exploitable weaknesses.",
+        "points": [
+          "Network & infrastructure VAPT",
+          "Web & mobile application testing",
+          "Cloud configuration review",
+          "Detailed report & re-testing"
+        ]
+      },
+      {
+        "icon": "audit",
+        "title": "Cyber Security Assessment",
+        "text": "A structured review of your security posture against industry frameworks.",
+        "points": [
+          "Risk & gap assessment",
+          "ISO 27001 / NIST alignment",
+          "Policy & process review",
+          "Prioritised remediation roadmap"
+        ]
+      },
+      {
+        "icon": "radar",
+        "title": "SIEM & SOC Monitoring",
+        "text": "Centralised log collection, threat detection and response.",
+        "points": [
+          "SIEM deployment & tuning",
+          "Use-case & alert design",
+          "24×7 SOC options",
+          "Incident response support"
+        ]
+      },
+      {
+        "icon": "lock",
+        "title": "Firewall & Network Security",
+        "text": "Next-generation firewalls, UTM and secure remote access.",
+        "points": [
+          "NGFW / UTM deployment",
+          "Firewall policy review",
+          "Secure VPN & ZTNA",
+          "Web & DNS filtering"
+        ]
+      },
+      {
+        "icon": "shield",
+        "title": "Endpoint & Email Security",
+        "text": "Protect every device and inbox from malware, ransomware and phishing.",
+        "points": [
+          "Antivirus, EDR & XDR",
+          "Email security & anti-phishing",
+          "Device encryption",
+          "Patch management"
+        ]
+      },
+      {
+        "icon": "people",
+        "title": "Security Awareness & Compliance",
+        "text": "Train staff and stay compliant with data protection requirements.",
+        "points": [
+          "Phishing simulations",
+          "Security awareness training",
+          "DPDP Act readiness",
+          "Data loss prevention (DLP)"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "it-support",
+    "title": "IT Support & AMC",
+    "icon": "headset",
+    "menu_tagline": "AMC, helpdesk, resident engineers",
+    "summary": "Annual maintenance contracts, managed helpdesk, on-site engineers and installation services that keep your IT running.",
+    "intro": "Your IT should just work. Our AMC and managed support plans keep systems healthy, fix issues fast and give you one team to call.",
+    "oem_categories": [],
+    "offerings": [
+      {
+        "icon": "wrench",
+        "title": "IT AMC",
+        "text": "Comprehensive and non-comprehensive maintenance for desktops, laptops, servers, networks, printers and CCTV.",
+        "points": [
+          "Preventive maintenance visits",
+          "Defined response times",
+          "Comprehensive & non-comprehensive",
+          "Asset register & health reports"
+        ]
+      },
+      {
+        "icon": "headset",
+        "title": "Managed Helpdesk",
+        "text": "Remote and on-site support for your users, without hiring a full IT team.",
+        "points": [
+          "Remote helpdesk",
+          "On-site support visits",
+          "User & email administration",
+          "Monthly service reports"
+        ]
+      },
+      {
+        "icon": "people",
+        "title": "Resident Engineers",
+        "text": "Dedicated on-site engineers deployed at your office for day-to-day IT.",
+        "points": [
+          "Full-time / part-time engineers",
+          "L1 / L2 support",
+          "Asset & vendor management",
+          "Backup coverage"
+        ]
+      },
+      {
+        "icon": "deploy",
+        "title": "Installation & Deployment",
+        "text": "Professional installation and commissioning of hardware, network and security equipment.",
+        "points": [
+          "Hardware installation",
+          "Server & network commissioning",
+          "Bulk laptop rollouts",
+          "Documentation & handover"
+        ]
+      },
+      {
+        "icon": "migrate",
+        "title": "Upgrades & Migration",
+        "text": "Planned upgrades with minimum downtime.",
+        "points": [
+          "Windows & server upgrades",
+          "Hardware refresh",
+          "Email & data migration",
+          "Office relocation / shifting"
+        ]
+      },
+      {
+        "icon": "doc",
+        "title": "IT Asset Management",
+        "text": "Track every device, licence and warranty in one place.",
+        "points": [
+          "Asset tagging & inventory",
+          "Warranty & licence tracking",
+          "Lifecycle planning",
+          "E-waste / ITAD coordination"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "consultancy",
+    "title": "IT Consultancy",
+    "icon": "compass",
+    "menu_tagline": "Infra consultancy, audits, vCIO",
+    "summary": "IT infrastructure consultancy, audits, cloud and security strategy, and virtual CIO services for informed IT decisions.",
+    "intro": "Get independent, practical advice before you spend. We assess where you are, define where you need to be, and build a budgeted roadmap to get there.",
+    "oem_categories": [],
+    "offerings": [
+      {
+        "icon": "compass",
+        "title": "IT Infrastructure Consultancy",
+        "text": "Design of end-to-end IT infrastructure for new offices, expansions and upgrades.",
+        "points": [
+          "Infrastructure assessment",
+          "Architecture & design",
+          "BOQ & budgeting",
+          "Vendor evaluation"
+        ]
+      },
+      {
+        "icon": "audit",
+        "title": "IT Audit & Compliance",
+        "text": "Independent review of your IT environment, licences and security controls.",
+        "points": [
+          "Infrastructure & security audit",
+          "Software licence compliance",
+          "ISO 27001 readiness",
+          "Audit reports & remediation"
+        ]
+      },
+      {
+        "icon": "people",
+        "title": "Virtual CIO / IT Advisory",
+        "text": "Senior IT leadership on demand, without a full-time CIO.",
+        "points": [
+          "IT strategy & roadmap",
+          "Budget planning",
+          "Vendor & contract management",
+          "Quarterly IT reviews"
+        ]
+      },
+      {
+        "icon": "cloud",
+        "title": "Cloud & Digital Strategy",
+        "text": "Decide what to move to the cloud, when, and at what cost.",
+        "points": [
+          "Cloud readiness assessment",
+          "TCO comparison",
+          "Microsoft 365 / Workspace adoption",
+          "Migration planning"
+        ]
+      },
+      {
+        "icon": "backup",
+        "title": "Business Continuity & DR Planning",
+        "text": "Plans and systems that keep you running through outages and incidents.",
+        "points": [
+          "BCP / DR policy drafting",
+          "RTO / RPO definition",
+          "DR architecture",
+          "DR drills & testing"
+        ]
+      },
+      {
+        "icon": "chart",
+        "title": "IT Procurement Advisory",
+        "text": "Get the right specification and the right price on large IT purchases.",
+        "points": [
+          "Requirement scoping",
+          "Specification & RFQ drafting",
+          "Quote comparison",
+          "OEM negotiations"
+        ]
+      }
+    ]
+  }
+]

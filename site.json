@@ -1,0 +1,214 @@
+{
+  "company": {
+    "name": "Genus Tech Solutions",
+    "tagline": "a bunch of tech solutions",
+    "phone": "+919311898358",
+    "phone_display": "+91 93118 98358",
+    "whatsapp": "919311898358",
+    "email": "info@genustechsol.com",
+    "address": "Nehru Place, New Delhi, India",
+    "map_query": "Nehru Place, New Delhi",
+    "hours": "Mon – Sat, 10:00 AM – 7:00 PM",
+    "linkedin": "",
+    "footer_text": "Genus Tech Solutions is a New Delhi based IT company supplying IT hardware and software, and delivering cloud, networking, cyber security, IT support and consultancy to multinational corporates and SMBs across India."
+  },
+  "seo": {
+    "title": "Genus Tech Solutions | IT Hardware, Software, Cloud, Networking & Cyber Security – New Delhi",
+    "description": "Genus Tech Solutions, New Delhi: IT hardware & software supplier and IT services company – laptops, servers, Microsoft 365, Google Workspace, AWS, Azure, networking, cyber security (VAPT, SIEM), IT AMC and consultancy."
+  },
+  "hero": {
+    "slides": [
+      {
+        "eyebrow": "IT Hardware · Software · Services",
+        "title": "IT hardware, software & managed IT solutions for growing businesses",
+        "text": "Genuine OEM hardware and software, backed by cloud, networking, cyber security and support from one accountable partner.",
+        "button_text": "Explore Services",
+        "button_link": "services.html"
+      },
+      {
+        "eyebrow": "Cyber Security",
+        "title": "Find the gaps before attackers do",
+        "text": "Penetration testing, cyber security assessments and SIEM monitoring to protect your people, devices and data.",
+        "button_text": "Security Services",
+        "button_link": "cyber-security.html"
+      },
+      {
+        "eyebrow": "Cloud & Productivity",
+        "title": "Move to the cloud with confidence",
+        "text": "AWS, Microsoft Azure, Google Cloud, Microsoft 365 and Google Workspace: planned, migrated and managed.",
+        "button_text": "Cloud Solutions",
+        "button_link": "cloud.html"
+      }
+    ]
+  },
+  "highlights": [
+    "Genuine OEM products",
+    "Dedicated account manager",
+    "Delhi NCR on-site support"
+  ],
+  "stats": [
+    {
+      "value": "7",
+      "label": "Service practices"
+    },
+    {
+      "value": "50+",
+      "label": "OEM technologies"
+    },
+    {
+      "value": "10+",
+      "label": "Industries served"
+    },
+    {
+      "value": "PAN India",
+      "label": "Product delivery"
+    }
+  ],
+  "home_intro": {
+    "heading": "Your technology partner, from requirement to support",
+    "paragraphs": [
+      "Genus Tech Solutions is a New Delhi based IT solutions company. We supply genuine IT hardware and software, and help organisations plan, deploy, secure and support their IT across cloud, networking, cyber security and ongoing support.",
+      "We work as a solution provider, not just a supplier: we understand the business need first, recommend what actually fits, and stay accountable long after delivery."
+    ],
+    "points": [
+      "Dedicated account manager for every client",
+      "Genuine products with OEM warranty and GST invoice",
+      "Design, deployment, AMC and consultancy under one roof"
+    ]
+  },
+  "about": {
+    "heading": "Solution providers, not just suppliers",
+    "paragraphs": [
+      "Genus Tech Solutions is a leading IT company based in New Delhi, India, with the primary objective of offering Information Technology products and services. With strong networks across India, we provide IT products and services in the hardware, software, networking and cloud domains.",
+      "Customer satisfaction has always been our primary objective. We believe in a culture of passion, commitment and professionalism. We're solution providers rather than just suppliers, and we bring you products that suit your requirements.",
+      "Every client gets a dedicated account manager for after-sales and support. Your business manager identifies your requirements and works out the best possible use of IT resources to deliver creative, highly focused solutions.",
+      "Our team is trained to assess the individual hardware, software and networking needs of every client, whether a multinational corporate house or a small and medium business. We design solutions, manage projects and supply IT products across hardware, software, server & cloud, backup & security, network infrastructure, CCTV surveillance, and IT support & AMC."
+    ],
+    "approach": [
+      "Understand the business need before quoting",
+      "Recommend right-sized, vendor-neutral solutions",
+      "Source genuine products through authorised channels",
+      "Install, configure, document and hand over properly",
+      "Support through AMC, helpdesk, renewals and reviews"
+    ],
+    "mission": "To provide the most effective technology, reliable support and solutions that help our clients improve IT efficiency and make their business more successful and profitable.",
+    "vision": "To be a successful IT company trusted by its customers for service excellence, collaborating with them to deliver innovative, cost-effective and reliable technology services.",
+    "values": "Passion for solving problems, commitment to every timeline we promise, and professionalism in every interaction."
+  },
+  "process": [
+    {
+      "title": "Understand",
+      "text": "We discuss your requirement, users, budget and timeline."
+    },
+    {
+      "title": "Design & Propose",
+      "text": "A clear solution, bill of materials and transparent quote."
+    },
+    {
+      "title": "Deliver & Deploy",
+      "text": "Genuine products delivered, installed, configured and documented."
+    },
+    {
+      "title": "Support & Optimise",
+      "text": "AMC, helpdesk, renewals and periodic reviews via your account manager."
+    }
+  ],
+  "why": [
+    {
+      "title": "Dedicated account manager",
+      "text": "One accountable contact who knows your setup, contracts and renewals."
+    },
+    {
+      "title": "Genuine OEM products",
+      "text": "Sourced through authorised channels with full manufacturer warranty."
+    },
+    {
+      "title": "Vendor-neutral advice",
+      "text": "We recommend what fits your needs and budget, not what earns the highest margin."
+    },
+    {
+      "title": "Single partner, full stack",
+      "text": "Hardware, software, cloud, network, security and support from one team."
+    },
+    {
+      "title": "Certified engineers",
+      "text": "Trained team for design, installation, configuration and troubleshooting."
+    },
+    {
+      "title": "Responsive support",
+      "text": "Fast quotes, on-site support across Delhi NCR and remote support PAN India."
+    }
+  ],
+  "industries": [
+    {
+      "name": "Banking & Finance",
+      "icon": "bank"
+    },
+    {
+      "name": "Healthcare & Pharma",
+      "icon": "health"
+    },
+    {
+      "name": "Manufacturing",
+      "icon": "factory"
+    },
+    {
+      "name": "Education",
+      "icon": "edu"
+    },
+    {
+      "name": "Retail & E-commerce",
+      "icon": "retail"
+    },
+    {
+      "name": "IT / ITES",
+      "icon": "it"
+    },
+    {
+      "name": "Real Estate & Construction",
+      "icon": "build"
+    },
+    {
+      "name": "Hospitality",
+      "icon": "hotel"
+    },
+    {
+      "name": "Logistics",
+      "icon": "logistics"
+    },
+    {
+      "name": "Startups & SMEs",
+      "icon": "rocket"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do you supply across India or only in Delhi?",
+      "answer": "We're based in Nehru Place, New Delhi and deliver products PAN India. On-site installation and support is available across Delhi NCR, with remote support everywhere else."
+    },
+    {
+      "question": "Are your products genuine and under OEM warranty?",
+      "answer": "Yes. All hardware and software is sourced through authorised distribution channels and comes with the manufacturer's warranty and a GST invoice."
+    },
+    {
+      "question": "Do you provide penetration testing and security audits?",
+      "answer": "Yes. We carry out network, web application and cloud VAPT and cyber security assessments, with a detailed report, remediation guidance and re-testing."
+    },
+    {
+      "question": "Do you offer AMC for systems you didn't supply?",
+      "answer": "Yes. We take over AMC for existing desktops, laptops, servers, networks, printers and CCTV after a quick health check."
+    },
+    {
+      "question": "Can you help us move to Microsoft 365, Google Workspace or the cloud?",
+      "answer": "Yes. We handle licensing, setup, email and data migration and user onboarding with minimal downtime."
+    },
+    {
+      "question": "How quickly can we get a quote?",
+      "answer": "Usually within one business day. Send your requirement through the enquiry form, email or WhatsApp."
+    }
+  ],
+  "cta": {
+    "heading": "Let's build smarter, more secure IT for your business",
+    "text": "Share your requirement and our team will respond within one business day."
+  }
+}

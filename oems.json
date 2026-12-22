@@ -1,0 +1,282 @@
+[
+  {
+    "name": "Dell",
+    "category": "Hardware",
+    "logo": ""
+  },
+  {
+    "name": "HP",
+    "category": "Hardware",
+    "logo": ""
+  },
+  {
+    "name": "Lenovo",
+    "category": "Hardware",
+    "logo": ""
+  },
+  {
+    "name": "Asus",
+    "category": "Hardware",
+    "logo": ""
+  },
+  {
+    "name": "Acer",
+    "category": "Hardware",
+    "logo": ""
+  },
+  {
+    "name": "Apple",
+    "category": "Hardware",
+    "logo": ""
+  },
+  {
+    "name": "Samsung",
+    "category": "Hardware",
+    "logo": ""
+  },
+  {
+    "name": "HPE",
+    "category": "Hardware",
+    "logo": ""
+  },
+  {
+    "name": "Epson",
+    "category": "Hardware",
+    "logo": ""
+  },
+  {
+    "name": "Canon",
+    "category": "Hardware",
+    "logo": ""
+  },
+  {
+    "name": "Brother",
+    "category": "Hardware",
+    "logo": ""
+  },
+  {
+    "name": "Synology",
+    "category": "Hardware",
+    "logo": ""
+  },
+  {
+    "name": "QNAP",
+    "category": "Hardware",
+    "logo": ""
+  },
+  {
+    "name": "Logitech",
+    "category": "Hardware",
+    "logo": ""
+  },
+  {
+    "name": "eSSL",
+    "category": "Surveillance & Biometrics",
+    "logo": ""
+  },
+  {
+    "name": "Biomax",
+    "category": "Surveillance & Biometrics",
+    "logo": ""
+  },
+  {
+    "name": "Hikvision",
+    "category": "Surveillance & Biometrics",
+    "logo": ""
+  },
+  {
+    "name": "CP Plus",
+    "category": "Surveillance & Biometrics",
+    "logo": ""
+  },
+  {
+    "name": "Dahua",
+    "category": "Surveillance & Biometrics",
+    "logo": ""
+  },
+  {
+    "name": "Matrix",
+    "category": "Surveillance & Biometrics",
+    "logo": ""
+  },
+  {
+    "name": "APC",
+    "category": "Power",
+    "logo": ""
+  },
+  {
+    "name": "Luminous",
+    "category": "Power",
+    "logo": ""
+  },
+  {
+    "name": "Microtek",
+    "category": "Power",
+    "logo": ""
+  },
+  {
+    "name": "Cisco",
+    "category": "Networking",
+    "logo": ""
+  },
+  {
+    "name": "HPE Aruba",
+    "category": "Networking",
+    "logo": ""
+  },
+  {
+    "name": "Juniper",
+    "category": "Networking",
+    "logo": ""
+  },
+  {
+    "name": "Ubiquiti",
+    "category": "Networking",
+    "logo": ""
+  },
+  {
+    "name": "TP-Link",
+    "category": "Networking",
+    "logo": ""
+  },
+  {
+    "name": "D-Link",
+    "category": "Networking",
+    "logo": ""
+  },
+  {
+    "name": "Netgear",
+    "category": "Networking",
+    "logo": ""
+  },
+  {
+    "name": "Ruckus",
+    "category": "Networking",
+    "logo": ""
+  },
+  {
+    "name": "Molex",
+    "category": "Networking",
+    "logo": ""
+  },
+  {
+    "name": "Microsoft 365",
+    "category": "Software",
+    "logo": ""
+  },
+  {
+    "name": "Google Workspace",
+    "category": "Software",
+    "logo": ""
+  },
+  {
+    "name": "Adobe",
+    "category": "Software",
+    "logo": ""
+  },
+  {
+    "name": "Autodesk",
+    "category": "Software",
+    "logo": ""
+  },
+  {
+    "name": "Windows Server",
+    "category": "Software",
+    "logo": ""
+  },
+  {
+    "name": "Tally Prime",
+    "category": "Software",
+    "logo": ""
+  },
+  {
+    "name": "Zoho",
+    "category": "Software",
+    "logo": ""
+  },
+  {
+    "name": "Quick Heal",
+    "category": "Software",
+    "logo": ""
+  },
+  {
+    "name": "Seqrite",
+    "category": "Software",
+    "logo": ""
+  },
+  {
+    "name": "AWS",
+    "category": "Cloud",
+    "logo": ""
+  },
+  {
+    "name": "Microsoft Azure",
+    "category": "Cloud",
+    "logo": ""
+  },
+  {
+    "name": "Google Cloud",
+    "category": "Cloud",
+    "logo": ""
+  },
+  {
+    "name": "Fortinet",
+    "category": "Cyber Security",
+    "logo": ""
+  },
+  {
+    "name": "Sophos",
+    "category": "Cyber Security",
+    "logo": ""
+  },
+  {
+    "name": "Palo Alto Networks",
+    "category": "Cyber Security",
+    "logo": ""
+  },
+  {
+    "name": "SonicWall",
+    "category": "Cyber Security",
+    "logo": ""
+  },
+  {
+    "name": "Check Point",
+    "category": "Cyber Security",
+    "logo": ""
+  },
+  {
+    "name": "Trend Micro",
+    "category": "Cyber Security",
+    "logo": ""
+  },
+  {
+    "name": "CrowdStrike",
+    "category": "Cyber Security",
+    "logo": ""
+  },
+  {
+    "name": "Microsoft Defender",
+    "category": "Cyber Security",
+    "logo": ""
+  },
+  {
+    "name": "Splunk",
+    "category": "Cyber Security",
+    "logo": ""
+  },
+  {
+    "name": "Wazuh",
+    "category": "Cyber Security",
+    "logo": ""
+  },
+  {
+    "name": "Veeam",
+    "category": "Backup",
+    "logo": ""
+  },
+  {
+    "name": "Acronis",
+    "category": "Backup",
+    "logo": ""
+  }
+]
