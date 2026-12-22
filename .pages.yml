@@ -3,14 +3,14 @@
 # and the "Build and deploy website" workflow publishes the change in about a minute.
 
 media:
-  input: assets/uploads
+  input: uploads
   output: /assets/uploads
 
 content:
   - name: company
     label: Company details & home page
     type: file
-    path: data/site.json
+    path: site.json
     fields:
       - name: company
         label: Company details
@@ -114,7 +114,7 @@ content:
   - name: services
     label: Services (7 service pages)
     type: file
-    path: data/services.json
+    path: services.json
     list: true
     fields:
       - { name: title, label: Service name, type: string, required: true }
@@ -150,7 +150,7 @@ content:
   - name: oems
     label: OEM partners / brands
     type: file
-    path: data/oems.json
+    path: oems.json
     list: true
     fields:
       - { name: name, label: Brand name, type: string, required: true }

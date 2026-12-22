@@ -2,7 +2,7 @@
 """
 Genus Tech Solutions – static site builder.
 
-Reads content from data/site.json, data/services.json and data/oems.json
+Reads content from site.json, services.json and oems.json (all in the top level of the repository)
 and writes the full website into _site/. GitHub Actions runs this on every
 change, so editing the JSON files (directly on GitHub or via Pages CMS)
 updates the live site automatically. No external packages needed.
@@ -10,11 +10,11 @@ updates the live site automatically. No external packages needed.
 import json, os, shutil, html
 from urllib.parse import quote
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "_site")
 load = lambda p: json.load(open(os.path.join(ROOT, p), encoding="utf-8"))
-SITE, SERVICES, OEMS = load("data/site.json"), load("data/services.json"), load("data/oems.json")
-ICONS = load("scripts/icons.json")
+SITE, SERVICES, OEMS = load("site.json"), load("services.json"), load("oems.json")
+ICONS = load("icons.json")
 ICONS.update({
   "arrow": '<path d="M5 12h14M13 6l6 6-6 6"/>',
   "up": '<path d="M12 19V5M6 11l6-6 6 6"/>',
@@ -322,7 +322,11 @@ def build_misc():
 def main():
     if os.path.exists(OUT): shutil.rmtree(OUT)
     os.makedirs(OUT)
-    shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"))
+    os.makedirs(os.path.join(OUT, "assets"))
+    for f in ["styles.css", "site.js", "favicon.svg", "logo.png"]:
+        shutil.copy(os.path.join(ROOT, f), os.path.join(OUT, "assets", f))
+    if os.path.isdir(os.path.join(ROOT, "uploads")):
+        shutil.copytree(os.path.join(ROOT, "uploads"), os.path.join(OUT, "assets", "uploads"))
     if os.path.exists(os.path.join(ROOT, "CNAME")): shutil.copy(os.path.join(ROOT, "CNAME"), OUT)
     build_home(); build_about(); build_services(); build_partners(); build_contact(); build_misc()
     for s in SERVICES: build_practice(s)
